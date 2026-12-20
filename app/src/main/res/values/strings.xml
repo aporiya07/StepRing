@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Step Ring</string>
+    <string name="counter_channel">Step counting</string>
+    <string name="counter_notification">Counting your steps</string>
+    <string name="widget_ring_label">Step Ring</string>
+    <string name="widget_ring_description">Today\'s steps on a ring toward your goal</string>
+    <string name="widget_strip_label">Step Ring strip</string>
+    <string name="widget_strip_description">Today\'s steps, distance and calories</string>
+</resources>
